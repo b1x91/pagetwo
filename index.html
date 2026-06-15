@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PageTwo — Brand &amp; Wireframe Brief v0.1</title>
+<meta name="theme-color" content="#2b2b2b">
+<script>document.documentElement.classList.add('js');</script>
+<meta name="description" content="PageTwo — 익명 기반 퀴어 라이프 플랫폼. 브랜드 & 와이어프레임 브리프.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20rx%3D%2722%27%20fill%3D%27%232b2b2b%27/%3E%3Cg%20transform%3D%22translate%2825.6%2C22%29%20scale%280.083%29%22%20fill%3D%22%23FFFFFF%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22586%22%20height%3D%22140%22/%3E%3Crect%20x%3D%22445%22%20y%3D%220%22%20width%3D%22141%22%20height%3D%22405%22/%3E%3Crect%20x%3D%220%22%20y%3D%22265%22%20width%3D%22586%22%20height%3D%22140%22/%3E%3Crect%20x%3D%220%22%20y%3D%22265%22%20width%3D%22141%22%20height%3D%22409%22/%3E%3Crect%20x%3D%22280%22%20y%3D%22535%22%20width%3D%22306%22%20height%3D%22139%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%20100%20100%27%3E%3Crect%20width%3D%27100%27%20height%3D%27100%27%20rx%3D%270%27%20fill%3D%27%232b2b2b%27/%3E%3Cg%20transform%3D%22translate%2825.6%2C22%29%20scale%280.083%29%22%20fill%3D%22%23FFFFFF%22%3E%3Crect%20x%3D%220%22%20y%3D%220%22%20width%3D%22586%22%20height%3D%22140%22/%3E%3Crect%20x%3D%22445%22%20y%3D%220%22%20width%3D%22141%22%20height%3D%22405%22/%3E%3Crect%20x%3D%220%22%20y%3D%22265%22%20width%3D%22586%22%20height%3D%22140%22/%3E%3Crect%20x%3D%220%22%20y%3D%22265%22%20width%3D%22141%22%20height%3D%22409%22/%3E%3Crect%20x%3D%22280%22%20y%3D%22535%22%20width%3D%22306%22%20height%3D%22139%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+:root{
+  --ink:#2b2b2b;
+  --ink-soft:#585858;
+  --paper:#FFFFFF;
+  --paper-2:#F1F1F1;
+  --neon:#2b2b2b;        /* 핑크 제거 -> 구조/CTA는 잉크 모노크롬 */
+  --neon-deep:#2b2b2b;
+  --amber:#E8A33D;       /* 유일한 액센트 : 목소리/AI/시그니처 (드물게) */
+  --amber-deep:#B97D1F;
+  --line:#E6E6E6;
+  --g1:#EDEDED;
+  --g2:#E0E0E0;
+  --g3:#CDCDCD;
+  --g4:#ABABAB;
+  --muted:#8C8C8C;
+  --r:14px;
+  --maxw:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  margin:0;
+  background:var(--paper);
+  color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  font-weight:400;
+  line-height:1.6;
+  letter-spacing:-0.01em;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{margin:0;font-weight:800;letter-spacing:-0.03em;line-height:1.15}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+:focus-visible{outline:2.5px solid var(--amber);outline-offset:3px;border-radius:4px}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--neon-deep)}
+.section{padding:96px 0;border-top:1px solid var(--line)}
+.section-num{display:inline-flex;align-items:baseline;gap:12px;margin-bottom:8px}
+.section-num .n{font-size:13px;font-weight:800;letter-spacing:0.14em;color:var(--neon-deep)}
+.section-num .lbl{font-size:13px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted)}
+.section h2{font-size:clamp(26px,4vw,38px);margin-bottom:14px}
+.section .lede{font-size:16px;color:var(--ink-soft);max-width:62ch;margin-bottom:44px}
+[id]{scroll-margin-top:84px}
+
+/* ---------- HEADER ---------- */
+header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,0.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:11px;cursor:pointer;background:none;border:0;padding:0;font:inherit;color:inherit}
+.mark{width:26px;height:26px;flex:none}
+.wordmark{font-weight:800;letter-spacing:-0.04em;font-size:19px}
+.wordmark .two{color:var(--neon)}
+.badge{font-size:11px;font-weight:700;letter-spacing:0.06em;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 9px;margin-left:4px}
+nav.desk{display:flex;align-items:center;gap:26px}
+nav.desk a{font-size:13.5px;font-weight:600;color:var(--ink-soft);transition:color .15s}
+nav.desk a:hover{color:var(--ink)}
+nav.desk a.next{color:var(--paper);background:var(--ink);padding:8px 16px;border-radius:999px;font-weight:700}
+nav.desk a.next:hover{background:var(--amber);color:#2b2b2b}
+.burger{display:none;width:42px;height:42px;border:1px solid var(--line);border-radius:11px;background:transparent;cursor:pointer;align-items:center;justify-content:center}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);position:relative;transition:.2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.2s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded="true"] span{background:transparent}
+.burger[aria-expanded="true"] span::before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded="true"] span::after{top:0;transform:rotate(-45deg)}
+.mobile-nav{display:none;border-top:1px solid var(--line);background:var(--paper)}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;padding:14px 28px;font-size:15px;font-weight:600;border-bottom:1px solid var(--line)}
+.mobile-nav a.next{color:var(--neon)}
+
+@media (max-width:860px){
+  nav.desk{display:none}
+  .burger{display:flex}
+}
+
+/* ---------- HERO ---------- */
+.hero{padding:84px 0 96px}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(52px,12vw,128px);line-height:0.92;letter-spacing:-0.05em}
+.hero h1 .two{color:var(--neon)}
+.hero .tagline{font-size:clamp(19px,3vw,27px);font-weight:600;margin-top:26px;letter-spacing:-0.02em}
+.hero .tagline .turn{color:var(--amber)}
+.hero .intro{font-size:16px;color:var(--ink-soft);max-width:58ch;margin-top:18px}
+.motif{margin-top:50px;max-width:560px}
+.motif svg{width:100%;height:auto;display:block;overflow:visible}
+.signature .b{fill:var(--ink);opacity:0;transform-box:fill-box}
+.signature .b1{transform:translateY(-70px);animation:sigDrop .62s cubic-bezier(.2,.85,.25,1) .15s forwards}
+.signature .b2{transform:translateX(80px);animation:sigRight .62s cubic-bezier(.2,.85,.25,1) .33s forwards}
+.signature .b3{transform:scaleX(.12);transform-origin:left center;animation:sigGrow .6s cubic-bezier(.2,.85,.25,1) .5s forwards}
+.signature .b4{transform:translateX(-72px);animation:sigLeft .62s cubic-bezier(.2,.85,.25,1) .66s forwards}
+.signature .b5{fill:var(--amber);transform:translateY(60px);animation:sigRise .66s cubic-bezier(.18,.9,.25,1) .82s forwards,sigPulse 2.8s ease-in-out 2s infinite}
+@keyframes sigDrop{to{opacity:1;transform:translateY(0)}}
+@keyframes sigRight{to{opacity:1;transform:translateX(0)}}
+@keyframes sigLeft{to{opacity:1;transform:translateX(0)}}
+@keyframes sigGrow{to{opacity:1;transform:scaleX(1)}}
+@keyframes sigRise{to{opacity:1;transform:translateY(0)}}
+@keyframes sigPulse{0%,100%{opacity:1}50%{opacity:.5}}
+.motif-label{font-size:34px;font-weight:700;letter-spacing:.4em;fill:var(--amber-deep);opacity:0;animation:sigTrack .85s cubic-bezier(.16,1,.3,1) 1.55s forwards}
+@keyframes sigTrack{to{opacity:1;letter-spacing:.14em}}
+/* logo assets */
+.mark{display:inline-block;vertical-align:middle}
+.brand{color:var(--ink)} .brand .mark{height:22px;width:auto} .brand .wm{height:14px;width:auto}
+.hero-wordmark{margin:0;line-height:0} .hero-wordmark img{width:min(560px,86%);height:auto;display:block}
+.lock{color:var(--ink)} .lock .mark{height:26px;width:auto} .lock .wm{height:24px;width:auto}
+.lock.dark{color:var(--paper)} .lock.dark .wm{filter:invert(1)}
+.lock.symbol .mark{height:58px}
+.scr-title .mark{height:11px;width:auto;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){.signature .b{opacity:1;transform:none;animation:none}.motif-label{opacity:1;animation:none}}
+
+/* ---------- NAMING ---------- */
+.name-card{background:var(--ink);color:var(--paper);border-radius:20px;padding:42px 40px;position:relative;overflow:hidden}
+.name-card .kicker{font-size:12px;font-weight:700;letter-spacing:0.18em;text-transform:uppercase;color:var(--amber)}
+.name-card .big{font-size:clamp(40px,8vw,72px);font-weight:800;letter-spacing:-0.05em;margin:14px 0 6px}
+.name-card .big .two{color:var(--amber)}
+.name-card .pron{font-size:14px;color:#b3b3b3;margin-bottom:24px}
+.name-card .why{font-size:16px;line-height:1.7;color:#e6e6e6;max-width:60ch}
+.name-card .why b{color:var(--paper);font-weight:700}
+.foldcorner{position:absolute;top:0;right:0;width:56px;height:56px;background:linear-gradient(225deg,var(--paper) 50%,transparent 50%);opacity:0.1}
+.alts{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;font-size:13.5px;color:var(--muted)}
+.alts .tag{border:1px solid var(--line);border-radius:999px;padding:6px 13px}
+.alts .tag b{color:var(--ink);font-weight:700}
+.footnote{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.6}
+
+/* ---------- BRAND IDENTITY ---------- */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.panel{border:1px solid var(--line);border-radius:var(--r);padding:26px;background:#FAFAFA}
+.panel h3{font-size:13px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--muted);margin-bottom:18px}
+.lock{height:108px;border-radius:11px;display:flex;align-items:center;justify-content:center;gap:9px;font-weight:800;font-size:22px;letter-spacing:-0.04em}
+.lock.light{background:var(--paper-2);color:var(--ink)}
+.lock.dark{background:var(--ink);color:var(--paper)}
+.lock.symbol{background:#FAFAFA;border:1px dashed var(--line)}
+.lock .two{color:var(--neon)}
+.lock-cap{font-size:12px;color:var(--muted);margin-top:10px}
+.swatch{display:flex;align-items:center;gap:14px;padding:13px 0;border-bottom:1px solid var(--line)}
+.swatch:last-child{border-bottom:0}
+.chip{width:42px;height:42px;border-radius:10px;flex:none;border:1px solid rgba(0,0,0,.08)}
+.swatch .meta{flex:1}
+.swatch .nm{font-weight:700;font-size:14.5px}
+.swatch .role{font-size:12.5px;color:var(--muted)}
+.swatch .hex{font-size:12px;font-weight:600;color:var(--ink-soft);font-feature-settings:"tnum"}
+.type-row{display:flex;align-items:baseline;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.type-row:last-child{border-bottom:0}
+.type-row .spec{font-size:12px;color:var(--muted);width:120px;flex:none}
+.tov{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tov .col h4{font-size:13px;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:12px}
+.tov .do h4{color:var(--neon-deep)}
+.tov .dont h4{color:var(--muted)}
+.tov ul{margin:0;padding-left:18px;font-size:14px;color:var(--ink-soft);line-height:1.85}
+.essence{font-size:clamp(20px,3.2vw,28px);font-weight:700;letter-spacing:-0.02em;line-height:1.4}
+.essence .turn{color:var(--amber)}
+
+/* ---------- WIREFRAMES ---------- */
+.wf-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.wf-card{border:1px solid var(--line);border-radius:18px;padding:26px 26px 30px;background:#FAFAFA}
+.wf-head{margin-bottom:22px}
+.wf-code{font-size:12px;font-weight:800;letter-spacing:0.12em;color:var(--neon-deep)}
+.wf-card h3{font-size:21px;margin:6px 0 4px}
+.wf-card .sub{font-size:14px;color:var(--muted)}
+.wf-body{display:flex;gap:24px;align-items:flex-start}
+.annos{flex:1;min-width:0}
+.anno{display:flex;gap:11px;margin-bottom:15px}
+.anno .num{flex:none;width:22px;height:22px;border-radius:50%;background:var(--ink);color:var(--paper);font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.anno .txt{font-size:13.5px;line-height:1.55;color:var(--ink-soft)}
+.anno .txt b{color:var(--ink);font-weight:700}
+.fcode{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:0.04em;color:var(--ink);background:rgba(43,43,43,.07);border-radius:5px;padding:1px 6px;margin-left:5px;vertical-align:1px}
+
+/* phone */
+.phone{flex:none;width:240px;background:var(--ink);border-radius:32px;padding:8px;box-shadow:0 22px 48px -22px rgba(43,43,43,.55)}
+.screen{background:#fff;border-radius:25px;overflow:hidden;position:relative;height:520px}
+.statusbar{height:26px;display:flex;align-items:center;justify-content:center;position:relative}
+.notch{width:74px;height:17px;background:var(--ink);border-radius:0 0 11px 11px;position:absolute;top:0;left:50%;transform:translateX(-50%)}
+.scr-pad{padding:10px 12px}
+.scr-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:11px}
+.scr-title{font-size:13px;font-weight:800}
+.ph-line{height:8px;background:var(--g2);border-radius:4px}
+.ph-line.s{height:6px}
+.ph-block{background:var(--g1);border-radius:8px}
+.row{display:flex;gap:6px;align-items:center}
+.cta{background:var(--neon);color:#fff;font-size:9.5px;font-weight:700;border-radius:7px;padding:6px 0;text-align:center}
+.pill{background:var(--g2);border-radius:999px;height:18px}
+.pill.on{background:var(--ink)}
+.pill.hot{background:var(--amber)}
+.dot-av{width:22px;height:22px;border-radius:50%;background:var(--g3);flex:none}
+.voice{background:rgba(232,163,61,.16);border:1px solid rgba(232,163,61,.5);border-radius:8px}
+.voice-tag{font-size:8.5px;font-weight:700;color:var(--amber-deep)}
+.bottomnav{position:absolute;bottom:0;left:0;right:0;height:38px;background:#fff;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-around;padding:0 6px}
+.bn{width:18px;height:18px;border-radius:5px;background:var(--g2)}
+.bn.act{background:var(--neon)}
+.fab{position:absolute;right:11px;bottom:50px;width:34px;height:34px;border-radius:50%;background:var(--neon);color:#fff;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:300;box-shadow:0 6px 14px -4px rgba(43,43,43,.4)}
+
+
+/* ---------- PHONE SCREEN KIT (hi-fi) ---------- */
+.scr{padding:11px 12px 64px;position:relative}
+.scr-h{display:flex;align-items:center;justify-content:space-between;margin-bottom:9px}
+.scr-logo{font-weight:800;font-size:13px;letter-spacing:-.04em}
+.ni{width:16px;height:16px;display:block}
+.pinrow{display:flex;align-items:center;gap:2px;font-size:8.5px;color:var(--ink-soft);font-weight:600}
+.pinrow .ni{width:11px;height:11px}
+.sb{display:flex;align-items:center;gap:6px;background:var(--g1);border-radius:9px;padding:7px 9px;margin-bottom:10px}
+.sb .mag{width:10px;height:10px;border:1.6px solid var(--g4);border-radius:50%;position:relative;flex:none}
+.sb .mag::after{content:"";position:absolute;width:5px;height:1.6px;background:var(--g4);right:-3px;bottom:-1px;transform:rotate(45deg)}
+.sb span{font-size:9px;color:var(--muted)}
+.promo{border-radius:11px;background:var(--ink);color:#fff;padding:11px 12px;margin-bottom:6px;position:relative;overflow:hidden;min-height:52px}
+.promo .k{font-size:7.5px;letter-spacing:.14em;font-weight:800;color:var(--amber);text-transform:uppercase}
+.promo .t{font-size:11.5px;font-weight:800;margin-top:5px;line-height:1.32}
+.promo .dots{position:absolute;bottom:9px;right:11px;display:flex;gap:3px}
+.promo .dots i{width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.32)}
+.promo .dots i.on{background:#fff;width:10px;border-radius:2px}
+.sec{display:flex;align-items:center;justify-content:space-between;margin:12px 0 7px}
+.sec b{font-size:11px;font-weight:800}
+.sec span{font-size:8px;color:var(--muted)}
+.hscroll{display:flex;gap:8px;overflow:hidden}
+.hcard{flex:none;width:76px}
+.hcard .im{width:76px;height:76px;border-radius:9px;background:var(--g2);position:relative;overflow:hidden}
+.hcard.poster .im{height:96px}
+.hcard .tt{font-size:8.5px;font-weight:700;margin-top:5px;line-height:1.25;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hcard .mt{font-size:7.5px;color:var(--muted);margin-top:2px}
+.tagm{position:absolute;top:5px;left:5px;font-size:7px;font-weight:800;background:rgba(43,43,43,.82);color:#fff;border-radius:4px;padding:2px 5px}
+.tagm.hot,.tagm.s{background:var(--amber);color:#2b2b2b}
+.price{font-size:9px;font-weight:800;margin-top:3px}
+.price s{color:var(--muted);font-weight:500;font-size:7.5px;margin-right:3px}
+.li{display:flex;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--line)}
+.li:last-child{border-bottom:0}
+.li .av{width:30px;height:30px;border-radius:8px;background:var(--g2);flex:none}
+.li .av.r{border-radius:50%}
+.li .bd{flex:1;min-width:0}
+.li .bd .n{font-size:9.5px;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .bd .s{font-size:8px;color:var(--muted);margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.li .rt{font-size:7.5px;color:var(--muted);flex:none}
+.ftag{font-size:7.5px;font-weight:700;background:var(--g1);color:var(--ink-soft);border-radius:5px;padding:3px 7px;flex:none}
+.chips2{display:flex;gap:5px;overflow:hidden;margin-bottom:9px}
+.c2{flex:none;font-size:8.5px;font-weight:700;padding:5px 9px;border-radius:999px;background:var(--g1);color:var(--ink-soft)}
+.c2.on{background:var(--ink);color:#fff}
+.chips{display:flex;gap:7px;overflow:hidden;margin-bottom:10px}
+.chip2{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;width:42px}
+.chip2 .ic{width:40px;height:40px;border-radius:50%;background:var(--g1);display:flex;align-items:center;justify-content:center;color:var(--ink-soft)}
+.chip2 .lb{font-size:7.5px;color:var(--ink-soft);font-weight:600;white-space:nowrap}
+.match{font-size:8.5px;font-weight:700;color:var(--amber-deep);background:rgba(232,163,61,.13);border:1px solid rgba(232,163,61,.34);border-radius:8px;padding:6px 9px;margin-bottom:9px}
+.seg{display:flex;background:var(--g1);border-radius:9px;padding:3px;margin-bottom:9px}
+.seg span{flex:1;text-align:center;font-size:9.5px;font-weight:700;padding:5px 0;border-radius:7px;color:var(--muted)}
+.seg span.on{background:#fff;color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.1)}
+.prof{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.mm{width:46px;height:46px;border-radius:13px;background:var(--g2);flex:none}
+.pn{font-size:11.5px;font-weight:800}
+.ps{font-size:8.5px;color:var(--muted);margin-top:2px}
+.wallet{background:var(--ink);border-radius:11px;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;margin:10px 0}
+.wl{font-size:8px;color:rgba(255,255,255,.6);font-weight:600;display:block}
+.wb{font-size:14px;font-weight:800;color:var(--amber)}
+.wbtns{display:flex;gap:6px}
+.wbtns span{font-size:8px;font-weight:700;color:#fff;border:1px solid rgba(255,255,255,.32);border-radius:7px;padding:5px 9px}
+.bdgs{display:flex;gap:7px;margin-bottom:10px}
+.bdg{width:30px;height:30px;border-radius:9px;background:var(--g1)}
+.bdg.on{background:var(--amber)}
+.mbar{height:7px;background:var(--g1);border-radius:4px;overflow:hidden}
+.mbar i{display:block;height:100%;width:60%;background:var(--ink);border-radius:4px}
+.scr .cta{margin-top:9px}
+.fnav{position:absolute;left:12px;right:12px;bottom:11px;height:46px;background:rgba(43,43,43,.97);border-radius:16px;display:flex;align-items:center;justify-content:space-around;padding:0 4px;box-shadow:0 10px 24px -10px rgba(43,43,43,.7);z-index:5}
+.fnav .it{display:flex;flex-direction:column;align-items:center;gap:3px;color:rgba(255,255,255,.42)}
+.fnav .it .l{font-size:7px;font-weight:600}
+.fnav .it.on{color:var(--amber)}
+.fnav .it.on .l{color:#fff}
+.fab2{position:absolute;right:14px;bottom:64px;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 9px 20px -7px rgba(43,43,43,.55);z-index:6}
+.fab2 .ni{width:18px;height:18px}
+/* ---------- ECONOMY ---------- */
+.eco-principle{background:var(--ink);color:var(--paper);border-radius:20px;padding:40px;margin-bottom:34px}
+.eco-principle .eyebrow{color:var(--amber);margin-bottom:18px}
+.eco-principle .lead{font-size:clamp(20px,3vw,26px);font-weight:700;letter-spacing:-0.02em;line-height:1.45;max-width:70ch}
+.eco-principle .lead .neon{color:var(--amber)}
+.eco-principle ul{margin:22px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.eco-principle li{font-size:13.5px;color:#d2d2d2;line-height:1.6;border-top:1px solid rgba(255,255,255,.13);padding-top:13px}
+.eco-principle li b{color:var(--paper);display:block;font-size:14.5px;margin-bottom:4px}
+.cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative;margin-bottom:34px}
+.cyc{border:1px solid var(--line);border-radius:14px;padding:20px 18px;background:#FAFAFA;position:relative}
+.cyc .step{font-size:11px;font-weight:800;letter-spacing:0.1em;color:var(--neon-deep)}
+.cyc h4{font-size:15px;margin:8px 0 6px}
+.cyc p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.cyc .arr{position:absolute;right:-12px;top:50%;transform:translateY(-50%);color:var(--g4);font-size:18px;z-index:2}
+.loopback{font-size:12.5px;color:var(--muted);text-align:center;margin-top:-18px;margin-bottom:34px}
+.loopback b{color:var(--neon-deep)}
+
+/* ---------- DISCUSSION ---------- */
+.discussion{background:var(--ink);color:var(--paper);padding:88px 0 96px}
+.discussion .eyebrow{color:var(--amber)}
+.discussion h2{color:var(--paper);font-size:clamp(26px,4vw,38px);margin:12px 0 8px}
+.discussion .lede{color:#b3b3b3;max-width:60ch;margin-bottom:44px}
+.disc-row{display:grid;grid-template-columns:46px 1fr auto;gap:18px;align-items:start;padding:20px 0;border-top:1px solid rgba(255,255,255,.13)}
+.disc-row .dn{font-size:13px;font-weight:800;color:var(--amber);padding-top:2px}
+.disc-row h4{font-size:16.5px;color:var(--paper);margin-bottom:5px}
+.disc-row p{font-size:13.5px;color:#aaaaaa;line-height:1.55;max-width:64ch}
+.dtag{font-size:11px;font-weight:700;letter-spacing:0.04em;border-radius:999px;padding:5px 12px;white-space:nowrap;align-self:start}
+.dtag.propose{background:rgba(232,163,61,.16);color:var(--amber);border:1px solid rgba(232,163,61,.4)}
+.dtag.plan{background:rgba(255,255,255,.13);color:#fff;border:1px solid rgba(255,255,255,.34)}
+.dtag.debate{background:rgba(255,255,255,.07);color:#cccccc;border:1px solid rgba(255,255,255,.18)}
+.disc-foot{margin-top:40px;font-size:12.5px;color:#8f8f8f;line-height:1.7}
+
+/* divider with fold */
+.rule{height:1px;background:var(--line);position:relative;margin:0}
+.rule::after{content:"";position:absolute;right:0;top:-4px;width:8px;height:8px;border-top:1px solid var(--line);border-right:1px solid var(--line);transform:rotate(45deg);background:var(--paper)}
+
+@media (max-width:860px){
+  .section{padding:68px 0}
+  .grid-2,.grid-3,.wf-grid{grid-template-columns:1fr}
+  .cycle{grid-template-columns:1fr 1fr}
+  .cyc .arr{display:none}
+  .eco-principle ul{grid-template-columns:1fr}
+  .tov{grid-template-columns:1fr}
+}
+@media (max-width:520px){
+  .wrap{padding:0 20px}
+  .wf-body{flex-direction:column;align-items:center}
+  .disc-row{grid-template-columns:30px 1fr;gap:12px}
+  .disc-row .dtag{grid-column:2;justify-self:start}
+}
+
+/* ---------- MOTION ---------- */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1),box-shadow .28s ease,border-color .28s ease}
+.js .reveal.left{transform:translateX(-34px)}
+.js .reveal.up{transform:translateY(28px)}
+.js .reveal.in{opacity:1;transform:none}
+.wf-card:hover,.panel:hover,.cyc:hover{box-shadow:0 16px 34px -20px rgba(43,43,43,.30);border-color:#d2d2d2}
+.name-card,.eco-principle{transition:box-shadow .3s ease}
+.name-card:hover,.eco-principle:hover{box-shadow:0 20px 44px -22px rgba(43,43,43,.5)}
+nav.desk a:not(.next){position:relative}
+nav.desk a:not(.next)::after{content:"";position:absolute;left:0;bottom:-5px;height:2px;width:0;background:var(--ink);transition:width .26s cubic-bezier(.16,1,.3,1)}
+nav.desk a:not(.next):hover::after{width:100%}
+.brand .mark{transition:transform .3s cubic-bezier(.16,1,.3,1)}
+.brand:hover .mark{transform:translateY(-1px) rotate(-4deg)}
+.cta{transition:filter .2s ease}
+.cta:hover{filter:brightness(1.18)}
+.swatch .chip{transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.swatch:hover .chip{transform:scale(1.12) rotate(3deg)}
+@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1!important;transform:none!important;transition:none}}
+</style>
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+  <div class="wrap bar">
+    <button class="brand" id="toTop" aria-label="맨 위로 · PageTwo"><svg class="mark" viewBox="0 0 586 674" fill="currentColor" aria-hidden="true"><rect x="0" y="0" width="586" height="140"/><rect x="445" y="0" width="141" height="405"/><rect x="0" y="265" width="586" height="140"/><rect x="0" y="265" width="141" height="409"/><rect x="280" y="535" width="306" height="139"/></svg><img class="wm" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAACyCAYAAAAd3mIuAAALkElEQVR42u3db2zU9R3A8d+fk4liqA2PJCtNWhOSkUhwaB+gbWYiPOMe8MDEBy0L+sAlW0n2YIvdqNpFt5lQzfDBRqQ8IFkMD8qzlmTSbjzowBFMqnEJhIJhj5qWKeIUyO1BKbTQKydq7+7T1yv50rvf9bxfP7/f9co7PUlLpVICAAAAAMSUGQEAAAAAxCUAAgAAAEBgAiAAAAAABCYAAgAAAEBgAiAAAAAABFYod8PU1FRjX19fjxFRqdbW1jMvvfTSO0v1eCdPntw8NTXVaPJUcm62tLScXerHHR4e3mr63M3mzZtPNjY2Ti3V442Pj2+4ePHiWpPnbp555pm/FQqFayZRG86ePdty5syZVpPgbp5++um/r1y58kuTuHeDg4PFl19++XfV3o+jR48+u3bt2ouOCFNTU40nT57cbBJUYuvWrcML3lAqlRZc586da06SpGRZla729vaRcufT97Ha29tHzN2qZO3Zs6d3Kc/N2WX2ViXr2LFjHUt5XnZ2dg6Yu1XJmp6ebqjG905r4bVnz55e56VVyTp37lyz58y3WwcOHOhyLK1aWseOHevw/c2qdJU7j7wFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACKxgBAAAAxDU0NLRtaGhoWzX3YeXKlV++/vrrv3Y0oDoEQAAAAAhsbGys7a233vpFNfdh9erV/xUAoXq8BRgAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAiuUu2HFihVfP/bYYx8aUe2bmppq/PTTT39oEktv3bp157u6ugZMorw33njjV1999dUPTKI62tvbRzs6OkZMonY1NzdPLOXjFYvFwaV+TOrT/fff/z9TqB0Rv5fXws8ITz755D+3bds2FGmuDQ0NlzxjgO9DZ2fnQT9Hljc2NtY2PDy8tVb3r2wAfOSRR/5z+vTpjQ5h7RsYGOjauXPnAZOozl/ce3t7e02ivP7+/m4BsLp/YXSOMlexWBwsFouDJgH19/08WgSshZ8R2traxrxOAlSmq6trwC8XLP66VssB0FuAAQAAACAwARAAAAAAAisYAQAAAPdiYmKieWBgoKva+9HV1TXg/00GUJ4ACAAAwD2ZmJhofuWVV/ZUez86OjpGBECA8rwFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACK5S7ob+/v9t46sOJEyeeMIXq+Oijj35ULBYHTaK8K1euPGAKy0tPT0/f+Pj4BpOoXF9fX8+GDRvGl+Kx3n777Z+///77PzF17ubQoUPPP/jgg1+YBABA/SsbAHfv3r3XeGBxk5OTa44cObLdJOCW48ePbxkdHW03icp1d3f3L9VjnTp1apPvW1Ti6tWr95kCAEAM3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHpx9OjRZ69cufJANfehqanpwqZNm045GtQLARAAAACoGy+++OKfz58/v66a+9DZ2XlwYGCgy9GgXngLMAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGAFI4B79/jjj/9r//79u0yivKeeeuofly9fXmUSy8f+/ft31csx/+CDD378wgsv/GU5HZ9XX331t93d3f3OVO7moYce+twUAABiqPkAOD09/XBDQ8Mlh4patGrVqssbN248bRLl5Xl+3RSWl9bW1jP1sq+XLl1qWG7Hp6mp6UJTU9MFZyoAACwf3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHqxY8eOw5OTk2uquQ9btmw57khQTwRAAAAAoG68+eabvzQF+Ga8BRgAAAAAAhMAAQAAACAwbwEGCGxkZKSjt7e31yQWNjEx0bzcvubBwcHi6dOnNzr6LGb9+vWfPPfcc381CaBeHD58eMd39fp24sSJJ2rha3r33Xd/2tjYOPVd/LfGxsbanCXU0vMsotHR0fZa3j8BECD4i1CtvxCxtAYHB4sHDx7sNAkWs3379iMCIFBP9u3b97NoX9Nrr732G0cWzzO+KwJgBUqlUvrZZ5+trvweaZKm3+y2dIGNd2678763f8786/M/f7HPrfR+5e+TJEmSfJEkyVVnDAAAAEDtEAArcP369fxP+97pnrstTZIkSdMkTWZCWJqmM9cXWNns5Sy7dT3Lbm7PsixJszTJ0mzm8s1tWZLN3X7b9buuPEvyG/fLsyzJsjzJ8izJ0izJ85nrsx+z7PZtty7n+eztd37M83zuWN5LkuRjZwwAAABA7fCPgAAAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAARWMALqVV9fX8/k5OSaau7DmjVrJh2JxR06dOj5q1ev3lfNfVi/fv0n1XjcAwcO7HQGUGvn6K5du/Z3dHSMmDqLaWpqumAKLIefEVpaWs46Et/+NczPPFRixYoVX5vCvWltbT2zd+/e3SbBt5GWSqWFb0jTUi3s4PT09MMNDQ2XqrkP165dK/z+D3/smTefmSEl6cyskjRNZ64vsLLZy1l263qW3dyeZVmSZmmSpdnM5ZvbsiSbu/2263ddeZbkN+6XZ1mSZXmS5VmSpVmS5zPXZz9m2e3bbl3O89nb7/yY5/ncsbyXJMnHnlYAAAAAtaPsbwC2tbWN1cQOFgrXqr0PaZqWHn300X/P23bjj3Tmj3kfZ2LgrctzV5Im87clsxEwTdI0uzMeZrOXb9yWzUbFbP59srnbZrZnWXozKM5enw2PM9vnfs7Cl+cGybnr5tcz3+eeUgAAAAC1pexvAAIAAAAA9c8/AgIAAAAAgQmAAAAAABCYAAgAAAAAgQmAAAAAABCYAAgAAAAAgf0fRvDP8CewaZYAAAAASUVORK5CYII=" alt="PAGE TWO"><span class="badge">Brief v0.1</span></button>
+    <nav class="desk" aria-label="섹션">
+      <a href="#naming">Naming</a>
+      <a href="#brand">Brand</a>
+      <a href="#wireframes">Wireframes</a>
+      <a href="#economy">Economy</a>
+      <a href="#discussion" class="next">Next →</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+      <span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="섹션 (모바일)">
+    <a href="#naming">01 — Naming</a>
+    <a href="#brand">02 — Brand Identity</a>
+    <a href="#wireframes">03 — Core Wireframes</a>
+    <a href="#economy">04 — Economy</a>
+    <a href="#discussion" class="next">Discussion · Next →</a>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow reveal up">Brand &amp; Wireframe Brief · 익명 기반 퀴어 라이프 플랫폼</p>
+    <h1 class="hero-wordmark reveal up"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAACyCAYAAAAd3mIuAAALkElEQVR42u3db2zU9R3A8d+fk4liqA2PJCtNWhOSkUhwaB+gbWYiPOMe8MDEBy0L+sAlW0n2YIvdqNpFt5lQzfDBRqQ8IFkMD8qzlmTSbjzowBFMqnEJhIJhj5qWKeIUyO1BKbTQKydq7+7T1yv50rvf9bxfP7/f9co7PUlLpVICAAAAAMSUGQEAAAAAxCUAAgAAAEBgAiAAAAAABCYAAgAAAEBgAiAAAAAABFYod8PU1FRjX19fjxFRqdbW1jMvvfTSO0v1eCdPntw8NTXVaPJUcm62tLScXerHHR4e3mr63M3mzZtPNjY2Ti3V442Pj2+4ePHiWpPnbp555pm/FQqFayZRG86ePdty5syZVpPgbp5++um/r1y58kuTuHeDg4PFl19++XfV3o+jR48+u3bt2ouOCFNTU40nT57cbBJUYuvWrcML3lAqlRZc586da06SpGRZla729vaRcufT97Ha29tHzN2qZO3Zs6d3Kc/N2WX2ViXr2LFjHUt5XnZ2dg6Yu1XJmp6ebqjG905r4bVnz55e56VVyTp37lyz58y3WwcOHOhyLK1aWseOHevw/c2qdJU7j7wFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACKxgBAAAAxDU0NLRtaGhoWzX3YeXKlV++/vrrv3Y0oDoEQAAAAAhsbGys7a233vpFNfdh9erV/xUAoXq8BRgAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAiuUu2HFihVfP/bYYx8aUe2bmppq/PTTT39oEktv3bp157u6ugZMorw33njjV1999dUPTKI62tvbRzs6OkZMonY1NzdPLOXjFYvFwaV+TOrT/fff/z9TqB0Rv5fXws8ITz755D+3bds2FGmuDQ0NlzxjgO9DZ2fnQT9Hljc2NtY2PDy8tVb3r2wAfOSRR/5z+vTpjQ5h7RsYGOjauXPnAZOozl/ce3t7e02ivP7+/m4BsLp/YXSOMlexWBwsFouDJgH19/08WgSshZ8R2traxrxOAlSmq6trwC8XLP66VssB0FuAAQAAACAwARAAAAAAAisYAQAAAPdiYmKieWBgoKva+9HV1TXg/00GUJ4ACAAAwD2ZmJhofuWVV/ZUez86OjpGBECA8rwFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACK5S7ob+/v9t46sOJEyeeMIXq+Oijj35ULBYHTaK8K1euPGAKy0tPT0/f+Pj4BpOoXF9fX8+GDRvGl+Kx3n777Z+///77PzF17ubQoUPPP/jgg1+YBABA/SsbAHfv3r3XeGBxk5OTa44cObLdJOCW48ePbxkdHW03icp1d3f3L9VjnTp1apPvW1Ti6tWr95kCAEAM3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHpx9OjRZ69cufJANfehqanpwqZNm045GtQLARAAAACoGy+++OKfz58/v66a+9DZ2XlwYGCgy9GgXngLMAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGAFI4B79/jjj/9r//79u0yivKeeeuofly9fXmUSy8f+/ft31csx/+CDD378wgsv/GU5HZ9XX331t93d3f3OVO7moYce+twUAABiqPkAOD09/XBDQ8Mlh4patGrVqssbN248bRLl5Xl+3RSWl9bW1jP1sq+XLl1qWG7Hp6mp6UJTU9MFZyoAACwf3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHqxY8eOw5OTk2uquQ9btmw57khQTwRAAAAAoG68+eabvzQF+Ga8BRgAAAAAAhMAAQAAACAwbwEGCGxkZKSjt7e31yQWNjEx0bzcvubBwcHi6dOnNzr6LGb9+vWfPPfcc381CaBeHD58eMd39fp24sSJJ2rha3r33Xd/2tjYOPVd/LfGxsbanCXU0vMsotHR0fZa3j8BECD4i1CtvxCxtAYHB4sHDx7sNAkWs3379iMCIFBP9u3b97NoX9Nrr732G0cWzzO+KwJgBUqlUvrZZ5+trvweaZKm3+y2dIGNd2678763f8786/M/f7HPrfR+5e+TJEmSfJEkyVVnDAAAAEDtEAArcP369fxP+97pnrstTZIkSdMkTWZCWJqmM9cXWNns5Sy7dT3Lbm7PsixJszTJ0mzm8s1tWZLN3X7b9buuPEvyG/fLsyzJsjzJ8izJ0izJ85nrsx+z7PZtty7n+eztd37M83zuWN5LkuRjZwwAAABA7fCPgAAAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAARWMALqVV9fX8/k5OSaau7DmjVrJh2JxR06dOj5q1ev3lfNfVi/fv0n1XjcAwcO7HQGUGvn6K5du/Z3dHSMmDqLaWpqumAKLIefEVpaWs46Et/+NczPPFRixYoVX5vCvWltbT2zd+/e3SbBt5GWSqWFb0jTUi3s4PT09MMNDQ2XqrkP165dK/z+D3/smTefmSEl6cyskjRNZ64vsLLZy1l263qW3dyeZVmSZmmSpdnM5ZvbsiSbu/2263ddeZbkN+6XZ1mSZXmS5VmSpVmS5zPXZz9m2e3bbl3O89nb7/yY5/ncsbyXJMnHnlYAAAAAtaPsbwC2tbWN1cQOFgrXqr0PaZqWHn300X/P23bjj3Tmj3kfZ2LgrctzV5Im87clsxEwTdI0uzMeZrOXb9yWzUbFbP59srnbZrZnWXozKM5enw2PM9vnfs7Cl+cGybnr5tcz3+eeUgAAAAC1pexvAAIAAAAA9c8/AgIAAAAAgQmAAAAAABCYAAgAAAAAgQmAAAAAABCYAAgAAAAAgf0fRvDP8CewaZYAAAAASUVORK5CYII=" alt="PageTwo"></h1>
+    <p class="tagline reveal up">세상이 보는 나는 1페이지. <span class="turn">진짜 나는 그 다음 장에.</span></p>
+    <p class="intro reveal up">홈 · 채팅(번개) · 모임 · 라이프 · MY 다섯 갈래로, 밤의 도시와 당신의 또 다른 자아를 잇는 익명 커뮤니티. 데이팅을 내려놓고, 활동과 소속·문화 소비에 집중한다.</p>
+
+    <div class="motif" aria-hidden="true"><svg class="signature" viewBox="0 0 1180 674"><g><rect class="b b1" x="0" y="0" width="586" height="140"/><rect class="b b2" x="445" y="0" width="141" height="405"/><rect class="b b3" x="0" y="265" width="586" height="140"/><rect class="b b4" x="0" y="265" width="141" height="409"/><rect class="b b5" x="280" y="535" width="306" height="139"/></g><text class="motif-label" x="680" y="372">PAGE TWO · 두 번째 장</text></svg></div>
+  </div>
+</section>
+
+<!-- ===== 01 NAMING ===== -->
+<section class="section" id="naming">
+  <div class="wrap">
+    <div class="section-num reveal up"><span class="n">01</span><span class="lbl">Naming</span></div>
+    <h2 class="reveal up">이름은 확정 — PageTwo</h2>
+    <p class="lede reveal up">기획안에 이미 정해진 이름을 그대로 채택했다. 다만 그 의미를 시그니처 메커니즘(<b>익명 위의 또 다른 자아</b>)에서 재정의해, 브랜드 전체를 끌고 갈 한 문장으로 묶었다.</p>
+
+    <div class="name-card reveal up">
+      <div class="foldcorner"></div>
+      <p class="kicker">Recommended · Confirmed</p>
+      <p class="big">Page<span class="two">Two</span></p>
+      <p class="pron">페이지투 · /peɪdʒ.tuː/ · 한·영 모두 깔끔한 2음절급, 워드마크 PAGE2로 압축</p>
+      <p class="why">이 앱의 핵심은 데이팅이 아니라 <b>익명</b>이다. 첫 장(1페이지)이 세상에 보이는 나라면, <b>두 번째 장</b>은 닉네임과 미니미로 살아가는 진짜 나. 미니미 컬렉션·익명 번개·분리된 모임 프로필이 모두 "두 번째 장"이라는 한 단어로 설명된다. 페이지를 넘기는 동작 자체가 시그니처 모티프가 된다.</p>
+    </div>
+
+    <p class="footnote"><b>검토했던 대안 (각주)</b> — <b>G-Forest</b> : 동물 미니미·동물의숲 컨셉을 직격하지만 브랜드가 '미니미 게임'으로 좁아짐(O2O·커뮤니티 폭을 담기 어려움). <b>Nocturne / 녹턴</b> : 밤 정서는 강하나 발음·검색성 약함. <b>P2</b> : 약칭으로만, 단독 브랜드로는 빈약. → 결론적으로 PageTwo가 폭(커뮤니티+O2O+미니미)과 컨셉(두 번째 자아)을 모두 안는 유일한 후보.</p>
+  </div>
+</section>
+
+<!-- ===== 02 BRAND IDENTITY ===== -->
+<section class="section" id="brand">
+  <div class="wrap">
+    <div class="section-num reveal up"><span class="n">02</span><span class="lbl">Brand Identity</span></div>
+    <h2 class="reveal up">브랜드 아이덴티티</h2>
+    <p class="lede reveal up">거의 무채색 시스템. 화이트 배경 + 잉크(#2b2b2b) 위에, 따뜻한 보이스 액센트(앰버) 하나만 남겼다. 핑크·무지개·보라 그라데이션을 의도적으로 비웠다 — 로고가 흑백인 만큼, 절제가 곧 정체성이다.</p>
+
+    <!-- logo lockups -->
+    <div class="grid-3" style="margin-bottom:24px">
+      <div class="panel reveal up">
+        <h3>Lockup · Light</h3>
+        <div class="lock light"><svg class="mark" viewBox="0 0 586 674" fill="currentColor" aria-hidden="true"><rect x="0" y="0" width="586" height="140"/><rect x="445" y="0" width="141" height="405"/><rect x="0" y="265" width="586" height="140"/><rect x="0" y="265" width="141" height="409"/><rect x="280" y="535" width="306" height="139"/></svg><img class="wm" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAACyCAYAAAAd3mIuAAALkElEQVR42u3db2zU9R3A8d+fk4liqA2PJCtNWhOSkUhwaB+gbWYiPOMe8MDEBy0L+sAlW0n2YIvdqNpFt5lQzfDBRqQ8IFkMD8qzlmTSbjzowBFMqnEJhIJhj5qWKeIUyO1BKbTQKydq7+7T1yv50rvf9bxfP7/f9co7PUlLpVICAAAAAMSUGQEAAAAAxCUAAgAAAEBgAiAAAAAABCYAAgAAAEBgAiAAAAAABFYod8PU1FRjX19fjxFRqdbW1jMvvfTSO0v1eCdPntw8NTXVaPJUcm62tLScXerHHR4e3mr63M3mzZtPNjY2Ti3V442Pj2+4ePHiWpPnbp555pm/FQqFayZRG86ePdty5syZVpPgbp5++um/r1y58kuTuHeDg4PFl19++XfV3o+jR48+u3bt2ouOCFNTU40nT57cbBJUYuvWrcML3lAqlRZc586da06SpGRZla729vaRcufT97Ha29tHzN2qZO3Zs6d3Kc/N2WX2ViXr2LFjHUt5XnZ2dg6Yu1XJmp6ebqjG905r4bVnz55e56VVyTp37lyz58y3WwcOHOhyLK1aWseOHevw/c2qdJU7j7wFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACKxgBAAAAxDU0NLRtaGhoWzX3YeXKlV++/vrrv3Y0oDoEQAAAAAhsbGys7a233vpFNfdh9erV/xUAoXq8BRgAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAiuUu2HFihVfP/bYYx8aUe2bmppq/PTTT39oEktv3bp157u6ugZMorw33njjV1999dUPTKI62tvbRzs6OkZMonY1NzdPLOXjFYvFwaV+TOrT/fff/z9TqB0Rv5fXws8ITz755D+3bds2FGmuDQ0NlzxjgO9DZ2fnQT9Hljc2NtY2PDy8tVb3r2wAfOSRR/5z+vTpjQ5h7RsYGOjauXPnAZOozl/ce3t7e02ivP7+/m4BsLp/YXSOMlexWBwsFouDJgH19/08WgSshZ8R2traxrxOAlSmq6trwC8XLP66VssB0FuAAQAAACAwARAAAAAAAisYAQAAAPdiYmKieWBgoKva+9HV1TXg/00GUJ4ACAAAwD2ZmJhofuWVV/ZUez86OjpGBECA8rwFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACK5S7ob+/v9t46sOJEyeeMIXq+Oijj35ULBYHTaK8K1euPGAKy0tPT0/f+Pj4BpOoXF9fX8+GDRvGl+Kx3n777Z+///77PzF17ubQoUPPP/jgg1+YBABA/SsbAHfv3r3XeGBxk5OTa44cObLdJOCW48ePbxkdHW03icp1d3f3L9VjnTp1apPvW1Ti6tWr95kCAEAM3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHpx9OjRZ69cufJANfehqanpwqZNm045GtQLARAAAACoGy+++OKfz58/v66a+9DZ2XlwYGCgy9GgXngLMAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGAFI4B79/jjj/9r//79u0yivKeeeuofly9fXmUSy8f+/ft31csx/+CDD378wgsv/GU5HZ9XX331t93d3f3OVO7moYce+twUAABiqPkAOD09/XBDQ8Mlh4patGrVqssbN248bRLl5Xl+3RSWl9bW1jP1sq+XLl1qWG7Hp6mp6UJTU9MFZyoAACwf3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHqxY8eOw5OTk2uquQ9btmw57khQTwRAAAAAoG68+eabvzQF+Ga8BRgAAAAAAhMAAQAAACAwbwEGCGxkZKSjt7e31yQWNjEx0bzcvubBwcHi6dOnNzr6LGb9+vWfPPfcc381CaBeHD58eMd39fp24sSJJ2rha3r33Xd/2tjYOPVd/LfGxsbanCXU0vMsotHR0fZa3j8BECD4i1CtvxCxtAYHB4sHDx7sNAkWs3379iMCIFBP9u3b97NoX9Nrr732G0cWzzO+KwJgBUqlUvrZZ5+trvweaZKm3+y2dIGNd2678763f8786/M/f7HPrfR+5e+TJEmSfJEkyVVnDAAAAEDtEAArcP369fxP+97pnrstTZIkSdMkTWZCWJqmM9cXWNns5Sy7dT3Lbm7PsixJszTJ0mzm8s1tWZLN3X7b9buuPEvyG/fLsyzJsjzJ8izJ0izJ85nrsx+z7PZtty7n+eztd37M83zuWN5LkuRjZwwAAABA7fCPgAAAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAARWMALqVV9fX8/k5OSaau7DmjVrJh2JxR06dOj5q1ev3lfNfVi/fv0n1XjcAwcO7HQGUGvn6K5du/Z3dHSMmDqLaWpqumAKLIefEVpaWs46Et/+NczPPFRixYoVX5vCvWltbT2zd+/e3SbBt5GWSqWFb0jTUi3s4PT09MMNDQ2XqrkP165dK/z+D3/smTefmSEl6cyskjRNZ64vsLLZy1l263qW3dyeZVmSZmmSpdnM5ZvbsiSbu/2263ddeZbkN+6XZ1mSZXmS5VmSpVmS5zPXZz9m2e3bbl3O89nb7/yY5/ncsbyXJMnHnlYAAAAAtaPsbwC2tbWN1cQOFgrXqr0PaZqWHn300X/P23bjj3Tmj3kfZ2LgrctzV5Im87clsxEwTdI0uzMeZrOXb9yWzUbFbP59srnbZrZnWXozKM5enw2PM9vnfs7Cl+cGybnr5tcz3+eeUgAAAAC1pexvAAIAAAAA9c8/AgIAAAAAgQmAAAAAABCYAAgAAAAAgQmAAAAAABCYAAgAAAAAgf0fRvDP8CewaZYAAAAASUVORK5CYII=" alt="PAGE TWO"></div>
+        <p class="lock-cap">밝은 배경 기본형</p>
+      </div>
+      <div class="panel reveal up">
+        <h3>Lockup · Dark</h3>
+        <div class="lock dark"><svg class="mark" viewBox="0 0 586 674" fill="currentColor" aria-hidden="true"><rect x="0" y="0" width="586" height="140"/><rect x="445" y="0" width="141" height="405"/><rect x="0" y="265" width="586" height="140"/><rect x="0" y="265" width="141" height="409"/><rect x="280" y="535" width="306" height="139"/></svg><img class="wm" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABQAAAACyCAYAAAAd3mIuAAALkElEQVR42u3db2zU9R3A8d+fk4liqA2PJCtNWhOSkUhwaB+gbWYiPOMe8MDEBy0L+sAlW0n2YIvdqNpFt5lQzfDBRqQ8IFkMD8qzlmTSbjzowBFMqnEJhIJhj5qWKeIUyO1BKbTQKydq7+7T1yv50rvf9bxfP7/f9co7PUlLpVICAAAAAMSUGQEAAAAAxCUAAgAAAEBgAiAAAAAABCYAAgAAAEBgAiAAAAAABFYod8PU1FRjX19fjxFRqdbW1jMvvfTSO0v1eCdPntw8NTXVaPJUcm62tLScXerHHR4e3mr63M3mzZtPNjY2Ti3V442Pj2+4ePHiWpPnbp555pm/FQqFayZRG86ePdty5syZVpPgbp5++um/r1y58kuTuHeDg4PFl19++XfV3o+jR48+u3bt2ouOCFNTU40nT57cbBJUYuvWrcML3lAqlRZc586da06SpGRZla729vaRcufT97Ha29tHzN2qZO3Zs6d3Kc/N2WX2ViXr2LFjHUt5XnZ2dg6Yu1XJmp6ebqjG905r4bVnz55e56VVyTp37lyz58y3WwcOHOhyLK1aWseOHevw/c2qdJU7j7wFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACKxgBAAAAxDU0NLRtaGhoWzX3YeXKlV++/vrrv3Y0oDoEQAAAAAhsbGys7a233vpFNfdh9erV/xUAoXq8BRgAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAhMAAQAAACAwARAAAAAAAiuUu2HFihVfP/bYYx8aUe2bmppq/PTTT39oEktv3bp157u6ugZMorw33njjV1999dUPTKI62tvbRzs6OkZMonY1NzdPLOXjFYvFwaV+TOrT/fff/z9TqB0Rv5fXws8ITz755D+3bds2FGmuDQ0NlzxjgO9DZ2fnQT9Hljc2NtY2PDy8tVb3r2wAfOSRR/5z+vTpjQ5h7RsYGOjauXPnAZOozl/ce3t7e02ivP7+/m4BsLp/YXSOMlexWBwsFouDJgH19/08WgSshZ8R2traxrxOAlSmq6trwC8XLP66VssB0FuAAQAAACAwARAAAAAAAisYAQAAAPdiYmKieWBgoKva+9HV1TXg/00GUJ4ACAAAwD2ZmJhofuWVV/ZUez86OjpGBECA8rwFGAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACEwABAAAAIDABEAAAAAACK5S7ob+/v9t46sOJEyeeMIXq+Oijj35ULBYHTaK8K1euPGAKy0tPT0/f+Pj4BpOoXF9fX8+GDRvGl+Kx3n777Z+///77PzF17ubQoUPPP/jgg1+YBABA/SsbAHfv3r3XeGBxk5OTa44cObLdJOCW48ePbxkdHW03icp1d3f3L9VjnTp1apPvW1Ti6tWr95kCAEAM3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHpx9OjRZ69cufJANfehqanpwqZNm045GtQLARAAAACoGy+++OKfz58/v66a+9DZ2XlwYGCgy9GgXngLMAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGACIAAAAAAEJgACAAAAQGAFI4B79/jjj/9r//79u0yivKeeeuofly9fXmUSy8f+/ft31csx/+CDD378wgsv/GU5HZ9XX331t93d3f3OVO7moYce+twUAABiqPkAOD09/XBDQ8Mlh4patGrVqssbN248bRLl5Xl+3RSWl9bW1jP1sq+XLl1qWG7Hp6mp6UJTU9MFZyoAACwf3gIMAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQmAAIAAAAAIEJgAAAAAAQWMEIAAAAgHqxY8eOw5OTk2uquQ9btmw57khQTwRAAAAAoG68+eabvzQF+Ga8BRgAAAAAAhMAAQAAACAwbwEGCGxkZKSjt7e31yQWNjEx0bzcvubBwcHi6dOnNzr6LGb9+vWfPPfcc381CaBeHD58eMd39fp24sSJJ2rha3r33Xd/2tjYOPVd/LfGxsbanCXU0vMsotHR0fZa3j8BECD4i1CtvxCxtAYHB4sHDx7sNAkWs3379iMCIFBP9u3b97NoX9Nrr732G0cWzzO+KwJgBUqlUvrZZ5+trvweaZKm3+y2dIGNd2678763f8786/M/f7HPrfR+5e+TJEmSfJEkyVVnDAAAAEDtEAArcP369fxP+97pnrstTZIkSdMkTWZCWJqmM9cXWNns5Sy7dT3Lbm7PsixJszTJ0mzm8s1tWZLN3X7b9buuPEvyG/fLsyzJsjzJ8izJ0izJ85nrsx+z7PZtty7n+eztd37M83zuWN5LkuRjZwwAAABA7fCPgAAAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAAQmAAIAAABAYAIgAAAAAARWMALqVV9fX8/k5OSaau7DmjVrJh2JxR06dOj5q1ev3lfNfVi/fv0n1XjcAwcO7HQGUGvn6K5du/Z3dHSMmDqLaWpqumAKLIefEVpaWs46Et/+NczPPFRixYoVX5vCvWltbT2zd+/e3SbBt5GWSqWFb0jTUi3s4PT09MMNDQ2XqrkP165dK/z+D3/smTefmSEl6cyskjRNZ64vsLLZy1l263qW3dyeZVmSZmmSpdnM5ZvbsiSbu/2263ddeZbkN+6XZ1mSZXmS5VmSpVmS5zPXZz9m2e3bbl3O89nb7/yY5/ncsbyXJMnHnlYAAAAAtaPsbwC2tbWN1cQOFgrXqr0PaZqWHn300X/P23bjj3Tmj3kfZ2LgrctzV5Im87clsxEwTdI0uzMeZrOXb9yWzUbFbP59srnbZrZnWXozKM5enw2PM9vnfs7Cl+cGybnr5tcz3+eeUgAAAAC1pexvAAIAAAAA9c8/AgIAAAAAgQmAAAAAABCYAAgAAAAAgQmAAAAAABCYAAgAAAAAgf0fRvDP8CewaZYAAAAASUVORK5CYII=" alt="PAGE TWO"></div>
+        <p class="lock-cap">밤·다크 화면용 (앱 기본 톤)</p>
+      </div>
+      <div class="panel reveal up">
+        <h3>Symbol</h3>
+        <div class="lock symbol"><svg class="mark" viewBox="0 0 586 674" fill="currentColor" aria-hidden="true"><rect x="0" y="0" width="586" height="140"/><rect x="445" y="0" width="141" height="405"/><rect x="0" y="265" width="586" height="140"/><rect x="0" y="265" width="141" height="409"/><rect x="280" y="535" width="306" height="139"/></svg></div>
+        <p class="lock-cap">앱 아이콘 · 파비콘 (기하학 P2 모노그램)</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- tagline / essence -->
+      <div class="panel reveal up">
+        <h3>Tagline &amp; Essence</h3>
+        <p class="essence">진짜 나는, <span class="turn">두 번째 장에.</span></p>
+        <p class="lock-cap" style="margin-top:16px;line-height:1.6">에센스 — <b style="color:var(--ink)">익명 위의 진짜 나</b>. 판단하지 않고, 감시하지 않고, 사람 대 사람으로. 시그니처는 <b style="color:var(--ink)">기하학 P2 모노그램</b> — 직각 블록이 맞물려 P와 2가 한 글자로 겹친다(1페이지 위에 겹쳐 쓰는 두 번째 장). 픽셀형 워드마크와 함께 디지털·익명의 톤을 만든다.</p>
+      </div>
+
+      <!-- colors -->
+      <div class="panel reveal up">
+        <h3>Color · 컬러 인코딩</h3>
+        <div class="swatch"><span class="chip" style="background:#2b2b2b"></span><span class="meta"><span class="nm">잉크 Ink</span><br><span class="role">구조 · CTA · 본문 · 다크 UI</span></span><span class="hex">#2b2b2b</span></div>
+        <div class="swatch"><span class="chip" style="background:#FFFFFF;border:1px solid var(--line)"></span><span class="meta"><span class="nm">화이트 White</span><br><span class="role">배경 · 여백</span></span><span class="hex">#FFFFFF</span></div>
+        <div class="swatch"><span class="chip" style="background:#E8A33D"></span><span class="meta"><span class="nm">앰버 Amber</span> <span style="font-size:11px;color:var(--amber-deep);font-weight:700">유일한 액센트</span><br><span class="role">사람의 목소리 · AI 하늘이의 말 · 시그니처 (드물게)</span></span><span class="hex">#E8A33D</span></div>
+      </div>
+
+      <!-- typography -->
+      <div class="panel reveal up">
+        <h3>Typography</h3>
+        <div class="type-row"><span class="spec">Display 800</span><span style="font-weight:800;font-size:24px;letter-spacing:-0.04em">PAGE2 두번째 장</span></div>
+        <div class="type-row"><span class="spec">Title 700</span><span style="font-weight:700;font-size:18px">오늘 강남 술벙 폭증 중</span></div>
+        <div class="type-row"><span class="spec">Body 400</span><span style="font-weight:400;font-size:15px">홈은 분위기를 소비하는 타임라인</span></div>
+        <div class="type-row"><span class="spec">Caption 600</span><span style="font-weight:600;font-size:12px;color:var(--muted)">참여자 23 · 방금 전 대화</span></div>
+        <p class="lock-cap" style="margin-top:14px">한·영을 한 벌로 처리하는 <b style="color:var(--ink)">Pretendard</b>. 위계는 색이 아니라 굵기(weight)로. 워드마크만 800·좁은 자간 허용.</p>
+      </div>
+
+      <!-- tone of voice -->
+      <div class="panel reveal up">
+        <h3>Tone of Voice</h3>
+        <div class="tov">
+          <div class="col do"><h4>Do</h4><ul>
+            <li>담백하게, 사람 대 사람으로</li>
+            <li>익명을 전제로 존중</li>
+            <li>행동을 분명히 (참여하기 · 결제하기)</li>
+            <li>밤의 정서, 가볍고 현재적인 톤</li>
+          </ul></div>
+          <div class="col dont"><h4>Don't</h4><ul>
+            <li>과한 이모지 · 선정적 표현</li>
+            <li>정체성 단정 · 분류 강요</li>
+            <li>감시·통제하는 어조</li>
+            <li>무지개·보라 그라데이션 남발</li>
+          </ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 03 CORE WIREFRAMES ===== -->
+<section class="section" id="wireframes">
+  <div class="wrap">
+    <div class="section-num reveal up"><span class="n">03</span><span class="lbl">Core Wireframes · Hi-fi</span></div>
+    <h2 class="reveal up">핵심 화면</h2>
+    <p class="lede reveal up">하단 5탭(홈·채팅·모임·라이프·MY)을 <b>플로팅 내비</b>로 띄운 고밀도 시안. 회색은 이미지·구조, <b style="color:var(--amber-deep)">앰버</b>는 사람의 목소리·AI·강조. 주석은 기능 코드(F1…)와 연결된다.</p>
+    <div class="wf-grid">
+<div class="wf-card reveal up"><div class="wf-head"><span class="wf-code">W1 · 홈 Home</span><h3>지금 벌어지는 흐름</h3><p class="sub">통합 검색 + 프로모션 + 큐레이션 피드</p></div><div class="wf-body"><div class="phone"><div class="screen"><div class="statusbar"><div class="notch"></div></div><div class="scr"><div class="scr-h"><span class="scr-logo">PAGE<span style="color:var(--amber)">2</span></span><div style="display:flex;gap:9px;color:var(--ink-soft)"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 19a2 2 0 0 0 4 0"/></svg><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H8l-4 4z"/></svg></div></div><div class="sb"><span class="mag"></span><span>유저 · 번개 · 모임 · 공연 검색</span></div><div class="promo"><span class="k">PAGE2 이벤트</span><div class="t">희귀 미니미 출몰 · 핑크머니 지원 중</div><div class="dots"><i class="on"></i><i></i><i></i></div></div><div class="sec"><b>인기 번개 🔥</b><span>더보기</span></div><div class="hscroll"><div class="hcard"><div class="im"><span class="tagm ">술</span></div><div class="tt">논현 술 한잔</div><div class="mt">지금 · 4/6명</div></div><div class="hcard"><div class="im"><span class="tagm ">코노</span></div><div class="tt">코노 콜</div><div class="mt">강남 · 2/4명</div></div><div class="hcard"><div class="im"><span class="tagm hot">급구</span></div><div class="tt">운동 메이트</div><div class="mt">을지로 · 모집</div></div></div><div class="sec"><b>특가 라이프</b><span>더보기</span></div><div class="hscroll"><div class="hcard"><div class="im"><span class="tagm hot">특가</span></div><div class="tt">이태원 바 ○○</div><div class="price"><s>12,000</s>9,900🅟</div></div><div class="hcard"><div class="im"><span class="tagm hot">오픈</span></div><div class="tt">퀴어 드랙쇼</div><div class="price">16,500🅟</div></div></div><div class="sec"><b>뜨는 모임 · 모임 글</b><span>더보기</span></div><div class="li"><div class="av r"></div><div class="bd"><div class="n">주말 등산 크루</div><div class="s">서울 · 활동중 12명</div></div><span class="ftag">운동</span></div><div class="li"><div class="av r"></div><div class="bd"><div class="n">심야 드라이브 크루</div><div class="s">방금 새 글 · 댓글 8</div></div><span class="rt">방금</span></div></div><div class="fnav"><div class="it on"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/></svg><span class="l">홈</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-3 3z"/></svg><span class="l">채팅</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c0-3 2.7-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2a3 3 0 0 1 0 5.6"/></svg><span class="l">모임</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 11H7z"/><path d="M9.2 8a2.8 2.8 0 0 1 5.6 0"/></svg><span class="l">라이프</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/></svg><span class="l">MY</span></div></div></div></div><div class="annos"><div class="anno"><span class="num">1</span><span class="txt"><b>통합 검색.</b> 유저·번개·모임·공연·바·키워드를 한 번에.<span class="fcode">F3</span></span></div><div class="anno"><span class="num">2</span><span class="txt"><b>프로모션 · NPC 스팟.</b> 이벤트·핑크머니 지원·희귀 미니미 출몰을 휘발성 카드로.<span class="fcode">F2</span></span></div><div class="anno"><span class="num">3</span><span class="txt"><b>큐레이션 피드.</b> 인기 번개·특가 라이프·뜨는 모임·모임 글을 한 흐름에서 소비.<span class="fcode">F1</span></span></div><div class="anno"><span class="num">4</span><span class="txt"><b>플로팅 내비.</b> 5탭이 콘텐츠 위에 떠 몰입을 유지. 홈 활성.</span></div></div></div></div>
+<div class="wf-card reveal up"><div class="wf-head"><span class="wf-code">W2 · 채팅 Chat &amp; 번개</span><h3>익명 실시간 연결</h3><p class="sub">만남·네트워킹·심심풀이, 모두 익명</p></div><div class="wf-body"><div class="phone"><div class="screen"><div class="statusbar"><div class="notch"></div></div><div class="scr"><div class="scr-h"><span class="scr-logo">채팅</span><div style="color:var(--ink-soft)"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div></div><div class="sb"><span class="mag"></span><span>지역 · 취미 · 테마 검색</span></div><div class="chips2"><span class="c2 on">전체</span><span class="c2">지역</span><span class="c2">취미</span><span class="c2">테마</span><span class="c2">이벤트</span><span class="c2">익명</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">🌙 잠 안 오는 사람들</div><div class="s">익명 · 새벽 수다</div></div><span class="rt">23명</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">🍺 논현 술메이트</div><div class="s">지역 · 즉석 모임</div></div><span class="rt">12명 · 방금</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">🎮 새벽 게임방</div><div class="s">취미 · 듀오 구함</div></div><span class="rt">31명</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">🎬 퀴어 영화 같이 볼 분</div><div class="s">테마 · 친목</div></div><span class="rt">9명</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">🏳️‍🌈 프라이드 애프터</div><div class="s">이벤트 · 네트워킹</div></div><span class="rt">방금</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">을지로 카페 동행</div><div class="s">지역 · 심심풀이</div></div><span class="rt">5명</span></div></div><div class="fab2"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><div class="fnav"><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/></svg><span class="l">홈</span></div><div class="it on"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-3 3z"/></svg><span class="l">채팅</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c0-3 2.7-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2a3 3 0 0 1 0 5.6"/></svg><span class="l">모임</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 11H7z"/><path d="M9.2 8a2.8 2.8 0 0 1 5.6 0"/></svg><span class="l">라이프</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/></svg><span class="l">MY</span></div></div></div></div><div class="annos"><div class="anno"><span class="num">1</span><span class="txt"><b>카테고리.</b> 전체·지역·취미·테마·이벤트·익명으로 방을 탐색·생성.<span class="fcode">F4</span></span></div><div class="anno"><span class="num">2</span><span class="txt"><b>익명 채팅방.</b> 만남·네트워킹·심심풀이. 모두 익명, 참여자·활성도 표시.<span class="fcode">F5</span></span></div><div class="anno"><span class="num">3</span><span class="txt"><b>빠른 생성(+).</b> 최소 정보로 개설 — 지역/취미/테마/이벤트 기반.</span></div><div class="anno"><span class="num">4</span><span class="txt"><b>플로팅 내비.</b> 채팅 활성.</span></div></div></div></div>
+<div class="wf-card reveal up"><div class="wf-head"><span class="wf-code">W3 · 모임 Groups</span><h3>지속형 커뮤니티</h3><p class="sub">카테고리·내 모임·추천 + AI 하늘이</p></div><div class="wf-body"><div class="phone"><div class="screen"><div class="statusbar"><div class="notch"></div></div><div class="scr"><div class="scr-h"><span class="scr-logo">모임</span><div style="color:var(--ink-soft)"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div></div><div class="sb"><span class="mag"></span><span>모임명 · 취미 · 지역 검색</span></div><div class="chips"><div class="chip2"><div class="ic"></div><span class="lb">운동</span></div><div class="chip2"><div class="ic"></div><span class="lb">게임</span></div><div class="chip2"><div class="ic"></div><span class="lb">여행</span></div><div class="chip2"><div class="ic"></div><span class="lb">술모임</span></div><div class="chip2"><div class="ic"></div><span class="lb">공연</span></div><div class="chip2"><div class="ic"></div><span class="lb">독서</span></div></div><div class="sec"><b>내 모임 3</b><span>전체</span></div><div class="chips"><div class="chip2"><div class="ic" style="background:var(--g2)"></div><span class="lb">등산크루</span></div><div class="chip2"><div class="ic" style="background:var(--g2)"></div><span class="lb">보드게임</span></div><div class="chip2"><div class="ic" style="background:var(--g2)"></div><span class="lb">드라이브</span></div></div><div class="sec"><b>이달의 모임 · 인기</b><span>더보기</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">퇴근 후 보드게임</div><div class="s">강남 · 18명 · 활동중 6</div></div><span class="ftag">게임</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">주말 등산 크루</div><div class="s">서울 · 24명 · 신규 8</div></div><span class="ftag">여행</span></div><div class="voice" style="padding:7px 9px;margin:9px 0"><span class="voice-tag">하늘이 — 오늘 우리 모임 12명이 활동했어요</span></div><div class="sec"><b>추천 모임</b></div><div class="li"><div class="av"></div><div class="bd"><div class="n">심야 드라이브 크루</div><div class="s">수도권 · 0/99 모집</div></div><span class="ftag">드라이브</span></div></div><div class="fab2"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><div class="fnav"><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/></svg><span class="l">홈</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-3 3z"/></svg><span class="l">채팅</span></div><div class="it on"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c0-3 2.7-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2a3 3 0 0 1 0 5.6"/></svg><span class="l">모임</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 11H7z"/><path d="M9.2 8a2.8 2.8 0 0 1 5.6 0"/></svg><span class="l">라이프</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/></svg><span class="l">MY</span></div></div></div></div><div class="annos"><div class="anno"><span class="num">1</span><span class="txt"><b>카테고리.</b> 운동·게임·여행·술모임·공연·독서.<span class="fcode">F6</span></span></div><div class="anno"><span class="num">2</span><span class="txt"><b>내 모임 · 활동 모임.</b> 가입/최근/인기/이달의 모임을 이미지 카드로 탐색.<span class="fcode">F6</span></span></div><div class="anno"><span class="num">3</span><span class="txt"><b>AI 하늘이(앰버).</b> 활동성·정산·미션·운세 보조 — 챗봇 아닌 운영 도우미.<span class="fcode">F7</span></span></div><div class="anno"><span class="num">4</span><span class="txt"><b>추천 모임 · 모임 글 + 개설(+).</b> 상세는 일정·정산·출석·가입신청 도구.<span class="fcode">F8</span></span></div></div></div></div>
+<div class="wf-card reveal up"><div class="wf-head"><span class="wf-code">W4 · 라이프 Life</span><h3>퀴어 생활권 O2O</h3><p class="sub">성향·지역 맞춤, 문화+가게 예약·결제</p></div><div class="wf-body"><div class="phone"><div class="screen"><div class="statusbar"><div class="notch"></div></div><div class="scr"><div class="scr-h"><span class="scr-logo">라이프</span><div style="display:flex;align-items:center;gap:8px;color:var(--ink-soft)"><span class="pinrow"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.2"/></svg>이태원</span><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div></div><div class="match">✦ 성향 · 지역 맞춤 추천</div><div class="seg"><span class="on">문화</span><span>가게</span></div><div class="chips2"><span class="c2 on">공연</span><span class="c2">전시</span><span class="c2">파티</span><span class="c2">바</span><span class="c2">왁싱</span><span class="c2">PT</span><span class="c2">마사지</span></div><div class="promo"><span class="k">이번 주</span><div class="t">인기 드랙쇼 예매 오픈 🎭</div><div class="dots"><i class="on"></i><i></i></div></div><div class="sec"><b>문화 · 이번 주</b><span>더보기</span></div><div class="hscroll"><div class="hcard poster"><div class="im"></div><div class="tt">퀴어 영화제</div><div class="mt">홍대 · 6/15</div></div><div class="hcard poster"><div class="im"></div><div class="tt">심야 디제잉</div><div class="mt">이태원 · 토</div></div><div class="hcard poster"><div class="im"><span class="tagm hot">HOT</span></div><div class="tt">드랙쇼</div><div class="mt">강남 · 금</div></div></div><div class="sec"><b>가게 · 추천</b><span>더보기</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">이태원 바 ○○</div><div class="s">단골 배찌 128 · 분위기 ✦</div></div><span class="ftag">예약</span></div><div class="li"><div class="av"></div><div class="bd"><div class="n">남성 전문 왁싱</div><div class="s">예약 가능 · 후기 4.9</div></div><span class="ftag">예약</span></div><div class="cta">핑크머니로 예약 · 결제</div></div><div class="fab2"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></div><div class="fnav"><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/></svg><span class="l">홈</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-3 3z"/></svg><span class="l">채팅</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c0-3 2.7-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2a3 3 0 0 1 0 5.6"/></svg><span class="l">모임</span></div><div class="it on"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 11H7z"/><path d="M9.2 8a2.8 2.8 0 0 1 5.6 0"/></svg><span class="l">라이프</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/></svg><span class="l">MY</span></div></div></div></div><div class="annos"><div class="anno"><span class="num">1</span><span class="txt"><b>맞춤 추천.</b> 성향·지역 분석으로 노출을 큐레이션.<span class="fcode">F9</span></span></div><div class="anno"><span class="num">2</span><span class="txt"><b>문화 / 가게 전환.</b> 공연·전시·파티 / 바·왁싱·PT·마사지를 세그먼트로.<span class="fcode">F9</span></span></div><div class="anno"><span class="num">3</span><span class="txt"><b>핑크머니 예약·결제.</b> 예약금·티켓·QR 현장 결제, 단골 배찌.<span class="fcode">F10</span></span></div><div class="anno"><span class="num">4</span><span class="txt"><b>사장님 권한(+).</b> 인증된 운영자만 가게·행사 등록(절차는 Next).</span></div></div></div></div>
+<div class="wf-card reveal up" style="grid-column:1 / -1"><div class="wf-head"><span class="wf-code">W5 · MY 마이</span><h3>또 다른 자아 허브</h3><p class="sub">미니미 카드 · 핑크머니 · 미션/뱃지</p></div><div class="wf-body"><div class="phone"><div class="screen"><div class="statusbar"><div class="notch"></div></div><div class="scr"><div class="scr-h"><span class="scr-logo">MY</span><div style="color:var(--ink-soft)"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg></div></div><div class="prof"><div class="mm"></div><div><div class="pn">익명의 페투인</div><div class="ps">Lv. 도그 · 활동 점수 1,240</div></div></div><div class="sec"><b>내 미니미 카드</b><span>전체 12</span></div><div class="hscroll"><div class="hcard"><div class="im"><span class="tagm s">S</span></div><div class="tt">용</div><div class="mt">S급</div></div><div class="hcard"><div class="im"><span class="tagm ">A</span></div><div class="tt">베어</div><div class="mt">A급</div></div><div class="hcard"><div class="im"><span class="tagm ">A</span></div><div class="tt">오터</div><div class="mt">A급</div></div><div class="hcard"><div class="im"></div><div class="tt">도그</div><div class="mt">보유</div></div></div><div class="cta">미니미 카드 뽑기 · 관리</div><div class="wallet"><div><span class="wl">핑크머니 잔액</span><span class="wb">42,800🅟</span></div><div class="wbtns"><span>충전</span><span>사용</span></div></div><div class="sec"><b>활동 · 업적</b><span>미션 3/5</span></div><div class="bdgs"><div class="bdg on"></div><div class="bdg on"></div><div class="bdg"></div><div class="bdg"></div><div class="bdg"></div></div><div class="mbar"><i></i></div></div><div class="fnav"><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9.5V20h14V9.5"/></svg><span class="l">홈</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v10H8l-3 3z"/></svg><span class="l">채팅</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="3"/><path d="M3.5 19c0-3 2.7-5 5.5-5s5.5 2 5.5 5"/><path d="M16 6.2a3 3 0 0 1 0 5.6"/></svg><span class="l">모임</span></div><div class="it"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 11H7z"/><path d="M9.2 8a2.8 2.8 0 0 1 5.6 0"/></svg><span class="l">라이프</span></div><div class="it on"><svg class="ni" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.2"/><path d="M5.5 20c0-3.5 2.9-6 6.5-6s6.5 2.5 6.5 6"/></svg><span class="l">MY</span></div></div></div></div><div class="annos"><div class="anno"><span class="num">1</span><span class="txt"><b>미니미 카드.</b> 구매·관리·컬렉션. 캣·도그·울프·베어 등 타입, 희소성(S/A급). 가챠 + 위치 기반 AR 수집.<span class="fcode">F11</span></span></div><div class="anno"><span class="num">2</span><span class="txt"><b>핑크머니 지갑.</b> 충전·사용·송금·예약금. 페투의 화폐 단위.<span class="fcode">F10</span></span></div><div class="anno"><span class="num">3</span><span class="txt"><b>활동 · 업적.</b> 미션·뱃지로 활동성과 신뢰를 시각화 — 익명 위에 쌓는 '나'.<span class="fcode">F12 · F13</span></span></div><div class="anno"><span class="num">4</span><span class="txt"><b>플로팅 내비.</b> MY 활성. 정보 수정·설정 진입.</span></div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 04 ECONOMY ===== -->
+<section class="section" id="economy">
+  <div class="wrap">
+    <div class="section-num reveal up"><span class="n">04</span><span class="lbl">Economy · 핑크머니 &amp; 미니미</span></div>
+    <h2 class="reveal up">이코노미 설계</h2>
+    <p class="lede reveal up">두 축 — <b>핑크머니</b>로 O2O 가치를 순환시키고, <b>미니미</b>를 수집·정체성·확산의 콘텐츠로 둔다. 핵심 원칙은 아래.</p>
+
+    <div class="eco-principle reveal up">
+      <p class="eyebrow">Principles</p>
+      <p class="lead">결제는 <span class="neon">현실로 새어 나가는 통로</span>, 미니미는 <span class="neon">레벨이 아니라 희소성</span>으로. 익명을 깨지 않는 선에서만 가치가 흐른다.</p>
+      <ul>
+        <li><b>익명 우선</b>모임 프로필과 페투 계정 프로필을 분리. 결제·정산도 신원 노출 없이.</li>
+        <li><b>희소성 = 의미</b>미니미는 페이 투 윈이 아님. 등급은 권한·표현의 차이일 뿐, 강함이 아니다.</li>
+        <li><b>O2O 순환</b>충전 → 결제 → 활동/리뷰 → 수집·선물 → 다시 충전. 앱 안에서 가치가 돈다.</li>
+      </ul>
+    </div>
+
+    <!-- virtuous cycle -->
+    <div class="cycle">
+      <div class="cyc reveal up"><span class="step">STEP 1</span><h4>충전</h4><p>핑크머니 충전. 첫 결제·이벤트 혜택으로 진입 장벽을 낮춘다.</p><span class="arr">→</span></div>
+      <div class="cyc reveal up"><span class="step">STEP 2</span><h4>결제 · 예약</h4><p>라이프에서 가게 예약·예약금·티켓·QR 현장 결제. 노쇼 방지.</p><span class="arr">→</span></div>
+      <div class="cyc reveal up"><span class="step">STEP 3</span><h4>활동 · 신뢰</h4><p>리뷰 작성·단골 배찌·출석/미션 → 마일리지와 활동성 적립.</p><span class="arr">→</span></div>
+      <div class="cyc reveal up"><span class="step">STEP 4</span><h4>수집 · 선물</h4><p>미니미 가챠·꾸미기·선물하기(굿즈·쿠폰·핑크머니). 다시 충전 유도.</p></div>
+    </div>
+    <p class="loopback">↺ STEP 4 → STEP 1 — 선물·가챠가 다음 <b>충전</b>을 부르는 선순환 루프</p>
+
+    <!-- acquire / use -->
+    <div class="grid-2">
+      <div class="panel reveal up">
+        <h3>획득 Acquire</h3>
+        <div class="anno"><span class="num" style="background:var(--neon)">＋</span><span class="txt"><b>핑크머니 충전</b> · 결제 시 마일리지 적립</span></div>
+        <div class="anno"><span class="num" style="background:var(--neon)">＋</span><span class="txt"><b>출석·미션 보상</b> · 모임 활동 보상(채팅방 머니)</span></div>
+        <div class="anno"><span class="num" style="background:var(--neon)">＋</span><span class="txt"><b>가챠 박스 10개 기본 제공</b> · 소진 시 구매</span></div>
+        <div class="anno"><span class="num" style="background:var(--neon)">＋</span><span class="txt"><b>AR 수집</b> · 위치 기반, 가게 비치 S급(확산 장치)</span></div>
+      </div>
+      <div class="panel reveal up">
+        <h3>사용 Use</h3>
+        <div class="anno"><span class="num" style="background:var(--ink)">－</span><span class="txt"><b>가게 예약·예약금</b> · 티켓 예매 · QR 결제</span></div>
+        <div class="anno"><span class="num" style="background:var(--ink)">－</span><span class="txt"><b>선물하기</b> · 가게 굿즈·쿠폰·핑크머니</span></div>
+        <div class="anno"><span class="num" style="background:var(--ink)">－</span><span class="txt"><b>미니미 가챠·꾸미기 아이템</b> · 시즌 한정 스킨</span></div>
+        <div class="anno"><span class="num" style="background:var(--ink)">－</span><span class="txt"><b>AI 하늘이 프리미엄</b> · 모임티콘 · 가게 구독</span></div>
+      </div>
+    </div>
+
+    <p class="footnote" style="margin-top:22px;border-left:3px solid var(--neon);padding-left:13px"><b>법무 체크 — '모임 정산' 기능.</b> 충전금을 보관·이체하는 정산은 전자금융거래법(선불전자지급수단 등록·한도)과 자금세탁(AML) 이슈가 걸린다. 기획안 본문에도 "일반적으로 불가"로 적힌 항목. 정산은 <b>이체가 아닌 '금액 계산·안내' 보조</b>로 한정하거나, 외부 결제·라이선스 확보 후 단계적 도입을 권한다. (이는 법률 자문이 아니며, 도입 전 전문가 검토 필요.)</p>
+  </div>
+</section>
+
+<!-- ===== DISCUSSION / NEXT ===== -->
+<section class="discussion" id="discussion">
+  <div class="wrap">
+    <p class="eyebrow reveal up">Discussion · Next</p>
+    <h2 class="reveal up">향후 방향성 논의</h2>
+    <p class="lede reveal up">개발·기획 합동 미팅에서 결정해야 할 항목. 태그 — <b style="color:var(--amber)">제안</b>(보이스) · <b style="color:#ffffff">방안</b>(화이트) · <b style="color:#cccccc">논의</b>(중립).</p>
+
+    <div class="disc-row reveal left"><span class="dn">01</span><div><h4>모임/페투 프로필 분리</h4><p>익명성 vs 신뢰의 균형. 분리 시 운영·신고는 어떻게 추적할지.</p></div><span class="dtag debate">논의</span></div>
+    <div class="disc-row reveal left"><span class="dn">02</span><div><h4>핑크머니 라이선스 · 정산 범위</h4><p>전자금융업 등록, 한도, AML. 정산을 '계산 보조'로 둘지 단계적 결제로 확장할지.</p></div><span class="dtag plan">방안</span></div>
+    <div class="disc-row reveal left"><span class="dn">03</span><div><h4>'사장님' 권한 부여 절차</h4><p>가게·서비스 인증 흐름. 라이프 등록 권한을 누구에게, 어떤 검증으로 줄지.</p></div><span class="dtag plan">방안</span></div>
+    <div class="disc-row reveal left"><span class="dn">04</span><div><h4>미니미 AR 수집 운영</h4><p>위치 기반·실패율·S급 가게 비치. 하나의 '이쪽 문화 현상'으로 만들 확산 설계.</p></div><span class="dtag propose">제안</span></div>
+    <div class="disc-row reveal left"><span class="dn">05</span><div><h4>NPC 세계관 운영 톤</h4><p>페이지투 번개/모임/컬쳐/이벤트 계정의 휘발성 노출 규칙과 어조.</p></div><span class="dtag propose">제안</span></div>
+    <div class="disc-row reveal left"><span class="dn">06</span><div><h4>특정인 지칭 자체검열 정의</h4><p>실명·인스타 닉네임 지칭 신고·삭제, 키워드 알림의 구체 기준과 예시.</p></div><span class="dtag debate">논의</span></div>
+    <div class="disc-row reveal left"><span class="dn">07</span><div><h4>초기 1년 무료 + 프로모션 정의</h4><p>'무료'의 범위, 쿠폰·지원금 이벤트 설계, 업소 방문 홍보 자료(팜플렛) 최종안.</p></div><span class="dtag plan">방안</span></div>
+    <div class="disc-row reveal left"><span class="dn">08</span><div><h4>미니미 디자인 방향 확정</h4><p>실사 캐릭터 폐기 → 동물의숲풍 라운드 동물 캐릭터. 굿즈화·확산까지 고려한 톤.</p></div><span class="dtag propose">제안</span></div>
+
+    <p class="disc-foot">현재 빌드 스크린샷(라이프·모임·채팅·채팅정보·번개)은 플레이스홀더/테스트 콘텐츠를 포함하고 있어, 본 브리프의 와이어프레임은 카피·이미지를 정식 톤으로 교체한 기준안입니다. · PageTwo — Brand &amp; Wireframe Brief v0.1</p>
+  </div>
+</section>
+
+<script>
+(function(){
+  "use strict";
+  var burger=document.getElementById('burger');
+  var mnav=document.getElementById('mobileNav');
+  function closeNav(){mnav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','메뉴 열기');}
+  function openNav(){mnav.classList.add('open');burger.setAttribute('aria-expanded','true');burger.setAttribute('aria-label','메뉴 닫기');}
+  burger.addEventListener('click',function(){burger.getAttribute('aria-expanded')==='true'?closeNav():openNav();});
+  mnav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',closeNav);});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeNav();});
+  var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(window.innerWidth>860)closeNav();},120);});
+  document.getElementById('toTop').addEventListener('click',function(){
+    var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({top:0,behavior:rm?'auto':'smooth'});
+  });
+})();
+</script>
+<script>
+(function(){
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els=[].slice.call(document.querySelectorAll('.reveal'));
+  if(reduce||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(!en.isIntersecting)return;
+      var el=en.target;
+      var sibs=[].slice.call(el.parentElement.children).filter(function(c){return c.classList.contains('reveal');});
+      var i=sibs.indexOf(el);
+      el.style.transitionDelay=(Math.min(i,8)*0.085)+'s';
+      el.classList.add('in');
+      io.unobserve(el);
+    });
+  },{threshold:0.14,rootMargin:'0px 0px -7% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>
